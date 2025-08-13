@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>Assignment3</title>
+</head>
+<body class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5  bg-secondary">
+
+    <div  style="background-color: blue;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5">
+    <h1 class="text-center">1. Area of a Triangle</h1>
+    <input type="number" placeholder="Height Of A Triangle" id="triangleInput" class="form-control">
+    <input type="number"  placeholder="Base Of  A Triangle" id="triangleInput"  class="form-control mt-3">
+    <button style="background: linear-gradient(100deg,#ffffff , #ffe5ec,#e0ffff);" onclick="calculateTriangleArea()" class="btn w-100 py-2 mt-3 mb-2  text-dark fw-bold fs-4" >Calculate Area</button>
+    <p id="triangleDisplay" style="color: white; margin-left: 20px;">The answer will display here....</p>
+    </div>
+
+<div  style="background-color:orangered;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5">
+    <h1 class="text-center  color-secondary">2. Area of A Square</h1>
+    <input type="number" placeholder="Height Of A Square" id="squareInput" class="form-control mt-5">
+    <button style="background: linear-gradient(100deg,#ff1000 , #cc3700,#800000);" onclick="calculateSquareArea()" class="btn w-100 py-2 mt-3 mb-2  text-dark fw-bold fs-4">Calculate Area</button>
+    <p id="squareDisplay" style="color: white;margin-left: 20px;">The answer will display here....</p>
+</div>
+
+    <div  style="background-color:#8ce0f3;" class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5" >
+    <h1 class="text-center  text-light">3. Area of A circle</h1>
+    <input type="number" placeholder="Radius of the circle" id="circleInput" class="form-control">
+    <button style="background: linear-gradient(100deg,#2193b0 , #6dd5ed,#ccf6ff);" onclick="calculateCircleArea()" class="btn w-100 py-2 mt-3 mb-2  text-dark fw-bold fs-4" >Calculate Area</button>
+    <p id="circleDisplay"   style="color: black;">The answer will display here....</p>
+    </div>
+
+    <div  style="background-color:orange;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5 ">
+    <h1 class="text-center  color-secondary">4. Area of A Quadrilateral</h1>
+    <input type="number" placeholder="length Of A Quadrilateral" id="quadrilateralInput" class="form-control mt-5">
+    <input type="number" placeholder="length Of A Quadrilateral" id="quadrilateralInput" class="form-control mt-5">
+    <input type="number" placeholder="length Of A Quadrilateral" id="quadrilateralInput" class="form-control mt-5">
+    <input type="number" placeholder="length Of A Quadrilateral" id="quadrilateralInput" class="form-control mt-5">
+    <button style="background-color: white;color: orange;" onclick="calculateQuadrilateralArea()" class="btn w-100 py-2 mt-3 mb-2  fw-bold fs-4">Calculate Area</button>
+    <p id="quadrilateralDisplay" style="color: black;margin-left: 20px;">The answer will display here....</p>
+</div>
+
+<div  style="background-color:gold;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5 ">
+    <h1 class="text-center" style="color: orangered;">5. Area of A Rhombus</h1>
+    <input type="number" placeholder="Diagonal Of A Rhombus" id="rhombusInput" class="form-control mt-5">
+    <input type="number" placeholder="Diagonal Of A Rhombus" id="rhombusInput" class="form-control mt-5">
+    <button style="background-color: orangered;color: white;" onclick="calculateRhombusArea()" class="btn w-100 py-2 mt-3 mb-2  fw-bold fs-4">Calculate Area</button>
+    <p id="rhombusDisplay" style="color:orangered;margin-left: 20px;">The answer will display here....</p>
+</div>
+
+<div  style="background-color:goldenrod;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5 ">
+    <h1 class="text-center" style="color:white;">6. Area of A Trapezium </h1>
+    <input type="number" placeholder="Area Of A Trapezium" id="trapeziumInput" class="form-control mt-3">
+    <input type="number" placeholder="Base Of A Trapezium" id="trapeziumInput" class="form-control mt-3">
+    <input type="number" placeholder="Height Of A Trapezium" id="trapeziumInput" class="form-control mt-3">
+    <button style="background-color: orangered;color: white;" onclick="calculateTrapeziumArea()" class="btn w-100 py-2 mt-3 mb-2  fw-bold fs-4">Calculate Area</button>
+    <p id="trapeziumDisplay" style="color:white;margin-left: 20px;">The answer will display here....</p>
+</div>
+
+<!-- not responding -->
+<div  style="background-color:goldenrod;border-radius: 20px;"  class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5 ">
+    <h1 class="text-center" style="color:white;">7. Area of A Parallelogram </h1>
+    <input type="number" placeholder="Base Of A Parallelogram" id="parallelogram" class="form-control mt-3">
+    <input type="number" placeholder="Height Of A Parallelogram" id="parallelogram" class="form-control mt-3">
+    <button style="background:linear-gradient(100deg,#ff1000 , #cc3700,#800000);" onclick="calculateParallelogramArea()" class="btn w-100 py-2 mt-3 mb-2  text-dark fw-bold fs-4">Calculate Area  </button> 
+    <p id="parallelogram" style="color:white;margin-left: 20px;">The answer will display here....</p>
+</div>
+
+
+
+
+<div  style="background-color:#8ce0f3;" class="w-100 container mx-auto p-lg-3 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-6 mb-5" >
+    <h1 class="text-center  text-dark">8. Area of A Mass Index</h1>
+    <input type="number" placeholder="weight of the Mass Index" id="massIndexInput" class="form-control mt-3">
+    <input type="number" placeholder="height of the Mass Index" id="massIndexInput" class="form-control mt-3">
+    <button style="background: linear-gradient(100deg,#2193a0 , #6dd5,#ccf6ff);" onclick="calculateMassIndexArea()" class="btn w-100 py-2 mt-3 mb-2  text-dark fw-bold fs-4">Calculate Area</button>
+    <p id="massIndexDisplay"   style="color: black;">The answer will display here....</p>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
